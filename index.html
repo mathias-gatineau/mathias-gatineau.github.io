@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mathias Gatineau</title>
+    <meta name="author" content="Mathias Gatineau">
+    <meta name="description" content="Mathias Gatineau, humanoid robotics and reinforcement learning at LAAS-CNRS, Toulouse.">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="icon" type="image/svg+xml" href="images/personal/portrait.svg">
+  </head>
+
+  <body>
+    <div id="main">
+
+      <div id="intro">
+        <div id="intro-text">
+          <h1>Mathias Gatineau</h1>
+          <p>
+            I am a research engineer intern in the Gepetto team at <a href="https://www.laas.fr/">LAAS-CNRS</a> in Toulouse, France, where I work on learning-based whole-body control for humanoid robots. I train <b>reinforcement learning</b> policies in GPU-parallel simulation, using motions <b>retargeted</b> from human movement, and <b>transfer them to real robots</b>, the Unitree R1 and H1-2.
+          </p>
+          <p>
+            I studied robotics at École Centrale de Nantes, with an exchange year in machine learning and control at Lund University.
+          </p>
+          <p>
+            I am interested in reinforcement learning, world models, imitation learning, sim-to-real transfer and control.
+          </p>
+          <p class="links">
+            <a href="https://scholar.google.com/citations?user=NljOpJwAAAAJ">Google Scholar</a>
+            <a href="https://github.com/matgat1">GitHub</a>
+            <a href="https://www.linkedin.com/in/mathias-gatineau/">LinkedIn</a>
+          </p>
+        </div>
+        <div id="intro-image">
+          <!-- Placeholder: replace with your own photo, e.g. images/personal/portrait.jpg -->
+          <img src="images/personal/portrait.svg" alt="Mathias Gatineau">
+        </div>
+      </div>
+
+      <h2 id="research">Research</h2>
+
+      <div class="entry">
+        <a class="thumbnail" href="https://gepetto.github.io/robot-motion/stairs-from-flat-ground/index.html">
+          <img src="images/research/stairs/teaser.gif" alt="Unitree R1 going up and down stairs" loading="lazy">
+        </a>
+        <div class="entry-text">
+          <h3><a href="https://gepetto.github.io/robot-motion/stairs-from-flat-ground/index.html">From Flat-Ground Recordings to Stair Climbing: Fast Humanoid Training through a World Model</a></h3>
+          <p><b>Mathias Gatineau</b>, Constant Roux, Philippe Souères, Nicolas Mansard, Olivier Stasse</p>
+          <p class="summary">Stair motions generated from flat-ground motion capture, and a policy trained through a world model in 46 minutes on one GPU. It climbs real stairs on the Unitree R1.</p>
+          <p>
+            <a href="https://gepetto.github.io/robot-motion/stairs-from-flat-ground/index.html">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+            <a href="https://gepetto.github.io/robot-motion/stairs-from-flat-ground/static/paper/stairs-from-flat-ground.pdf">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+            <a href="https://github.com/matgat1/stairs-from-flat-ground">Code</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <a class="thumbnail" href="https://gepetto.github.io/robot-motion/certified-sysid/index.html">
+          <img src="images/research/sysid/teaser.gif" alt="Exciting trajectories played on the anchored robot" loading="lazy">
+        </a>
+        <div class="entry-text">
+          <h3><a href="https://gepetto.github.io/robot-motion/certified-sysid/index.html">Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation</a></h3>
+          <p>Constant Roux, <b>Mathias Gatineau</b>, Vincent Bonnet, Thomas Flayols, Olivier Stasse, Philippe Souères</p>
+          <p class="summary">Short robot motions whose identification accuracy is certified before they are played. The identified Unitree H1-2 model brings the simulator closer to the real robot.</p>
+          <p>
+            <a href="https://gepetto.github.io/robot-motion/certified-sysid/index.html">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+            <a href="https://arxiv.org/abs/2612.33252">Paper</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <a class="thumbnail" href="https://gepetto.github.io/robot-motion/ddr/index.html">
+          <img src="images/research/ddr/teaser.gif" alt="Unitree H1-2 performing a kung-fu motion" loading="lazy">
+        </a>
+        <div class="entry-text">
+          <h3><a href="https://gepetto.github.io/robot-motion/ddr/index.html">Direct Dynamic Retargeting for Humanoid Imitation Learning from Videos</a></h3>
+          <p>Constant Roux, Ludovic De Matteïs, <b>Mathias Gatineau</b>, Armand Jordana, Valentin Guillet, Nicolas Mansard, Olivier Stasse, Philippe Souères</p>
+          <p class="summary">Turns monocular videos into dynamically feasible humanoid motions by tracking human keypoints inside a physics simulator. Deployed zero-shot on the Unitree H1-2 and R1.</p>
+          <p>
+            <a href="https://gepetto.github.io/robot-motion/ddr/index.html">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+            <a href="https://arxiv.org/abs/2605.23762">Paper</a>
+          </p>
+        </div>
+      </div>
+
+      <h2 id="projects">Projects</h2>
+
+      <div class="entry">
+        <a class="thumbnail" href="https://github.com/matgat1/safe-bimanual-rl">
+          <img src="images/projects/safe-bimanual-rl/tray_pickup.gif" alt="Two robot arms picking up a tray in simulation" loading="lazy">
+          <img src="images/projects/safe-bimanual-rl/reach_cube.gif" alt="Two robot arms reaching for a cube in simulation" loading="lazy">
+        </a>
+        <div class="entry-text">
+          <h3><a href="https://github.com/matgat1/safe-bimanual-rl">Safe Bimanual RL: Safe Reinforcement Learning for Two-Arm Manipulation</a></h3>
+          <p class="summary">
+            Two robot arms learn to coordinate in MuJoCo, from touching a cube to grasping a tray by both handles, lifting it and keeping it level.
+          </p>
+          <p class="summary">
+            The project uses the MushroomRL library. It compares standard reinforcement learning (SAC) with D-ATACOM, which builds safety constraints into learning. The tray task is first split into a reach phase and a grasp phase, then learned end to end by a single policy, with SAC or PPO, in hundreds of environments simulated in parallel on the GPU with MuJoCo Warp.
+          </p>
+          <p>
+            <a href="https://github.com/matgat1/safe-bimanual-rl">Code</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Second project: copy the "entry" block above and fill it in here. -->
+
+      <div id="footer">
+        Website template by <a href="https://andyzeng.github.io/">Andy Zeng</a>, adapted from <a href="https://qiayuanl.github.io/">Qiayuan Liao</a>'s version.
+      </div>
+
+    </div>
+  </body>
+</html>

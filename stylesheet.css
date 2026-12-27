@@ -1,0 +1,116 @@
+/* Template by Andy Zeng (https://andyzeng.github.io/), adapted from the version by Qiayuan Liao (https://qiayuanl.github.io/). */
+
+* { box-sizing: border-box; }
+
+body, h1, h2, h3, p { margin: 0; padding: 0; }
+
+body {
+  font-family: 'Asap', roboto, sans-serif;
+  font-size: 1em;
+  line-height: 1.5em;
+  color: #150c21;
+}
+
+#main {
+  max-width: 54em;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(20, 110, 190);
+}
+
+a:hover { border-bottom: 1px solid rgb(20, 110, 190); }
+
+h1 {
+  font-size: 2.4em;
+  line-height: 3em;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 1.6em;
+  line-height: 2.4em;
+  margin-top: 0.5em;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 1em;
+  line-height: 1.5em;
+  font-weight: 400;
+}
+
+h3 a { color: #150c21; }
+h3 a:hover { color: rgb(20, 110, 190); }
+
+/* Profile */
+
+#intro {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+#intro-text { flex: 1; }
+#intro-text p + p { margin-top: 1.5em; }
+.links a { margin-right: 1.5em; }
+
+#intro-image { width: 30%; }
+
+#intro-image img {
+  display: block;
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Research and project entries: photo and clip on the left, text on the right */
+
+.entry {
+  display: flex;
+  gap: 2%;
+  margin: 1em 0 2em;
+}
+
+.thumbnail {
+  flex: 0 0 26%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 0.4em;
+}
+
+.thumbnail:hover { border-bottom: none; }
+
+.thumbnail img,
+.thumbnail video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.entry-text { flex: 1; min-width: 0; }
+.entry-text p { color: #6b747d; }
+.entry-text p.summary { color: #150c21; margin: 0.4em 0; }
+
+#footer {
+  color: #6b747d;
+  margin-top: 4em;
+  line-height: 2.5em;
+}
+
+@media (max-width: 56em) {
+  #main { padding: 0 1em; }
+}
+
+@media (max-width: 40em) {
+  h1 { line-height: 1.5em; }
+  #intro { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; padding-top: 1em; }
+  #intro-image { width: 45%; }
+  .entry { flex-direction: column; gap: 0.6em; }
+  .thumbnail { flex: none; flex-direction: row; }
+  .thumbnail > * { flex: 1; min-width: 0; }
+}
