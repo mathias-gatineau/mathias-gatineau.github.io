@@ -57,7 +57,7 @@ h3 a:hover { color: rgb(20, 110, 190); }
 #intro-text p + p { margin-top: 1.5em; }
 .links a { margin-right: 1.5em; }
 
-#intro-image { width: 30%; }
+#intro-image { width: 22%; }
 
 #intro-image img {
   display: block;
