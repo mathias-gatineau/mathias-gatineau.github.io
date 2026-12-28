@@ -57,11 +57,14 @@ h3 a:hover { color: rgb(20, 110, 190); }
 #intro-text p + p { margin-top: 1.5em; }
 .links a { margin-right: 1.5em; }
 
-#intro-image { width: 22%; }
+#intro-image { width: 18%; }
 
 #intro-image img {
   display: block;
   width: 100%;
+  aspect-ratio: 8 / 9; /* crops the bottom 10% of the 4:5 photo */
+  object-fit: cover;
+  object-position: top;
   border-radius: 5px;
 }
 
@@ -109,7 +112,7 @@ h3 a:hover { color: rgb(20, 110, 190); }
 @media (max-width: 40em) {
   h1 { line-height: 1.5em; }
   #intro { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; padding-top: 1em; }
-  #intro-image { width: 45%; }
+  #intro-image { width: 38%; }
   .entry { flex-direction: column; gap: 0.6em; }
   .thumbnail { flex: none; flex-direction: row; }
   .thumbnail > * { flex: 1; min-width: 0; }
