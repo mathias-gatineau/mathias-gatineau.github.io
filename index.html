@@ -89,15 +89,11 @@
       <div class="entry">
         <a class="thumbnail" href="https://github.com/matgat1/safe-bimanual-rl">
           <img src="images/projects/safe-bimanual-rl/tray_pickup.gif" alt="Two robot arms picking up a tray in simulation" loading="lazy">
-          <img src="images/projects/safe-bimanual-rl/reach_cube.gif" alt="Two robot arms reaching for a cube in simulation" loading="lazy">
         </a>
         <div class="entry-text">
           <h3><a href="https://github.com/matgat1/safe-bimanual-rl">Safe Bimanual RL: Safe Reinforcement Learning for Two-Arm Manipulation</a></h3>
           <p class="summary">
-            Two robot arms learn to coordinate in MuJoCo, from touching a cube to grasping a tray by both handles, lifting it and keeping it level.
-          </p>
-          <p class="summary">
-            The project uses the MushroomRL library. It compares standard reinforcement learning (SAC) with D-ATACOM, which builds safety constraints into learning. The tray task is first split into a reach phase and a grasp phase, then learned end to end by a single policy, with SAC or PPO, in hundreds of environments simulated in parallel on the GPU with MuJoCo Warp.
+            Two robot arms learn to grasp a tray by both handles, lift it and keep it level in MuJoCo simulation. The project compares standard reinforcement learning (SAC) with D-ATACOM, which builds safety constraints into learning.
           </p>
           <p>
             <a href="https://github.com/matgat1/safe-bimanual-rl">Code</a>
